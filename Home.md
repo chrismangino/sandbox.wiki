@@ -1,1 +1,1 @@
-This message will self-destruct via WebHook
+Self-Destructing Web Hook
